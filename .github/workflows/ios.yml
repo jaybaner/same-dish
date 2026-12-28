@@ -8,8 +8,13 @@ permissions:
   contents: write
 jobs:
   build:
-    runs-on: macos-26
-    timeout-minutes: 90
+    # Two kinds of Mac, because GitHub sometimes has none free of one kind.
+    strategy:
+      fail-fast: false
+      matrix:
+        mac: [macos-26, macos-26-intel]
+    runs-on: ${{ matrix.mac }}
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -18,23 +23,36 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run check
-      - run: npx expo prebuild --platform ios
       - name: Compile for the iPhone simulator
         run: |
           set -o pipefail
-          xcodebuild -workspace ios/*.xcworkspace -scheme SameDish -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build ARCHS=arm64 CODE_SIGNING_ALLOWED=NO | tail -60
-      - name: Tap through it and take screenshots
+          mkdir -p shots
+          npx expo prebuild --platform ios 2>&1 | tee shots/prebuild.log
+          xcodebuild -workspace ios/*.xcworkspace -scheme SameDish -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build ARCHS=$(uname -m) CODE_SIGNING_ALLOWED=NO > shots/xcodebuild.log 2>&1 || { grep -nE 'error:|BUILD FAILED' shots/xcodebuild.log | head -40; tail -60 shots/xcodebuild.log; exit 1; }
+          tail -3 shots/xcodebuild.log
+      - name: Tap through it and take screenshots in both App Store sizes
         env:
           MAESTRO_CLI_NO_ANALYTICS: 1
-          MAESTRO_DRIVER_STARTUP_TIMEOUT: 240000
+          MAESTRO_DRIVER_STARTUP_TIMEOUT: 300000
         run: |
-          ID=$(xcrun simctl list devices available | grep -m1 'Pro Max' | grep -oE '[0-9A-F-]{36}')
-          xcrun simctl boot "$ID" && xcrun simctl bootstatus "$ID" -b
-          xcrun simctl status_bar "$ID" override --time 9:41 --batteryState charged --batteryLevel 100 --wifiBars 3
-          xcrun simctl install "$ID" build/Build/Products/Release-iphonesimulator/*.app
           brew install maestro || brew install mobile-dev-inc/tap/maestro
-          mkdir -p shots && cd shots && maestro --device "$ID" test ../e2e/flow.yaml || FAILED=1
-          ls -la; cd ..
+          FAILED=0
+          shoot() {
+            ID=$(xcrun simctl list devices available | grep -m1 -E "$2" | grep -oE '[0-9A-F-]{36}')
+            xcrun simctl boot "$ID" && xcrun simctl bootstatus "$ID" -b
+            xcrun simctl status_bar "$ID" override --time 9:41 --batteryState charged --batteryLevel 100 --wifiBars 3 --cellularBars 4
+            xcrun simctl install "$ID" build/Build/Products/Release-iphonesimulator/*.app
+            mkdir -p "shots/$1"
+            (cd "shots/$1" && maestro --device "$ID" test ../../e2e/flow.yaml 2>&1 | tee flow.log; exit "${PIPESTATUS[0]}") || FAILED=1
+            xcrun simctl shutdown "$ID"
+          }
+          shoot medium 'iPhone [0-9]+ Pro \('
+          shoot large 'iPhone [0-9]+ Pro Max \('
+          sips -g pixelWidth -g pixelHeight shots/*/*.png || true
+          exit $FAILED
+      - name: Save screenshots and logs to their own branch
+        if: always()
+        run: |
           git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout --orphan screenshots && git reset -q && git add -f shots && git commit -qm "Screenshots from the iPhone simulator" && git push -f origin screenshots
-          exit ${FAILED:-0}
+          B=screenshots-${{ matrix.mac }}
+          git checkout --orphan "$B" && git reset -q && git add -f shots && git commit -qm "Screenshots from the iPhone simulator" && git push -f origin "$B"
