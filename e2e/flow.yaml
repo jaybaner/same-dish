@@ -1,0 +1,32 @@
+appId: io.github.jaybaner.samedish
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "All"
+    timeout: 60000
+- takeScreenshot: 1-dishes
+- tapOn: "Chicken shawarma.*"
+- extendedWaitUntil:
+    visible: "Make it my usual"
+    timeout: 15000
+- waitForAnimationToEnd
+- takeScreenshot: 2-shawarma
+- tapOn: "Make it my usual"
+- assertVisible: "Remove usual"
+- tapOn: "Close"
+- waitForAnimationToEnd
+- tapOn: "Butter chicken and naan.*"
+- waitForAnimationToEnd
+- takeScreenshot: 3-butter-chicken
+- tapOn: "Make it my usual"
+- tapOn: "Close"
+- waitForAnimationToEnd
+- tapOn: "Usuals.*"
+- assertVisible: "Chicken shawarma.*"
+- takeScreenshot: 4-usuals
+- tapOn: "Chicken shawarma.*"
+- waitForAnimationToEnd
+- tapOn: "Share it"
+- waitForAnimationToEnd
+- takeScreenshot: 9-share-check
