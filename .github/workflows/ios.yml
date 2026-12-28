@@ -1,0 +1,40 @@
+name: iphone app
+on:
+  push:
+    branches: [main]
+    paths: ['App.tsx', 'src/**', 'app.json', 'package.json', 'e2e/**', '.github/workflows/ios.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test
+      - run: npm run check
+      - run: npx expo prebuild --platform ios
+      - name: Compile for the iPhone simulator
+        run: |
+          set -o pipefail
+          xcodebuild -workspace ios/*.xcworkspace -scheme SameDish -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build ARCHS=arm64 CODE_SIGNING_ALLOWED=NO | tail -60
+      - name: Tap through it and take screenshots
+        env:
+          MAESTRO_CLI_NO_ANALYTICS: 1
+          MAESTRO_DRIVER_STARTUP_TIMEOUT: 240000
+        run: |
+          ID=$(xcrun simctl list devices available | grep -m1 'Pro Max' | grep -oE '[0-9A-F-]{36}')
+          xcrun simctl boot "$ID" && xcrun simctl bootstatus "$ID" -b
+          xcrun simctl status_bar "$ID" override --time 9:41 --batteryState charged --batteryLevel 100 --wifiBars 3
+          xcrun simctl install "$ID" build/Build/Products/Release-iphonesimulator/*.app
+          brew install maestro || brew install mobile-dev-inc/tap/maestro
+          mkdir -p shots && cd shots && maestro --device "$ID" test ../e2e/flow.yaml || FAILED=1
+          ls -la; cd ..
+          git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan screenshots && git reset -q && git add -f shots && git commit -qm "Screenshots from the iPhone simulator" && git push -f origin screenshots
+          exit ${FAILED:-0}
