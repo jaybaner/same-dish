@@ -6,6 +6,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: iphone-app
+  cancel-in-progress: true
 jobs:
   build:
     # Two kinds of Mac, because GitHub sometimes has none free of one kind.
@@ -40,31 +43,57 @@ jobs:
           npx expo prebuild --platform ios 2>&1 | tee shots/prebuild.log
           xcodebuild -workspace ios/*.xcworkspace -scheme SameDish -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build ARCHS=$(uname -m) CODE_SIGNING_ALLOWED=NO > shots/xcodebuild.log 2>&1 || { grep -nE 'error:|BUILD FAILED' shots/xcodebuild.log | head -40; tail -60 shots/xcodebuild.log; exit 1; }
           tail -3 shots/xcodebuild.log
-      - name: Tap through it and take screenshots in both App Store sizes
-        env:
-          MAESTRO_CLI_NO_ANALYTICS: 1
-          MAESTRO_DRIVER_STARTUP_TIMEOUT: 300000
+      - name: Take screenshots in both App Store sizes
         run: |
-          FAILED=0
+          APP=io.github.jaybaner.samedish
           shoot() {
             ID=$(xcrun simctl list devices available | grep -m1 -E "$2" | grep -oE '[0-9A-F-]{36}')
+            mkdir -p "shots/$1"
             xcrun simctl boot "$ID" && xcrun simctl bootstatus "$ID" -b
             xcrun simctl status_bar "$ID" override --time 9:41 --batteryState charged --batteryLevel 100 --wifiBars 3 --cellularBars 4
+            # Let links open the app without a "Open in Same Dish?" question.
+            PREFS="$HOME/Library/Developer/CoreSimulator/Devices/$ID/data/Library/Preferences/com.apple.launchservices.schemeapproval"
+            defaults write "$PREFS" "com.apple.CoreSimulator.CoreSimulatorBridge-->samedish" -string "$APP"
+            xcrun simctl shutdown "$ID"; xcrun simctl boot "$ID"; xcrun simctl bootstatus "$ID" -b
             xcrun simctl install "$ID" build/Build/Products/Release-iphonesimulator/*.app
-            mkdir -p "shots/$1"
-            # Plain proof that the app opens, taken without Maestro.
-            xcrun simctl launch "$ID" io.github.jaybaner.samedish && sleep 25
-            xcrun simctl io "$ID" screenshot "shots/$1/0-opens.png" || true
-            (cd "shots/$1" && maestro --device "$ID" test ../../e2e/flow.yaml 2>&1 | tee flow.log; exit "${PIPESTATUS[0]}") || FAILED=1
+            xcrun simctl launch "$ID" $APP && sleep 20
+            xcrun simctl io "$ID" screenshot "shots/$1/0-after-20s.png"
+            sleep 60
+            xcrun simctl spawn "$ID" launchctl list | grep samedish > "shots/$1/running.txt" || echo "NOT RUNNING" > "shots/$1/running.txt"
+            xcrun simctl spawn "$ID" log show --last 3m --style compact --predicate 'process == "SameDish" OR (process == "SpringBoard" AND eventMessage CONTAINS "samedish")' | tail -1500 > "shots/$1/app.log" || true
+            mkdir -p shots/crashes && cp ~/Library/Logs/DiagnosticReports/SameDish* shots/crashes/ 2>/dev/null || true
+            xcrun simctl io "$ID" screenshot "shots/$1/1-dishes.png"
+            # Three saved usuals, in the same file the app writes.
+            STORE="$(xcrun simctl get_app_container "$ID" $APP data)/Library/Application Support/$APP/RCTAsyncLocalStorage_V1"
+            mkdir -p "$STORE"
+            python3 -c 'import json,sys; json.dump({"same-dish-1": json.dumps({"usuals": {"chicken-shawarma": 0, "butter-chicken": 0, "ramen": 0}, "numbers": True, "asked": True})}, open(sys.argv[1], "w"))' "$STORE/manifest.json"
+            snap() {
+              xcrun simctl terminate "$ID" $APP || true
+              xcrun simctl openurl "$ID" "samedish://?$2"; sleep 30
+              xcrun simctl io "$ID" screenshot "shots/$1.png"
+            }
+            snap "$1/2-shawarma" 'dish=chicken-shawarma'
+            snap "$1/3-butter-chicken" 'dish=butter-chicken'
+            snap "$1/4-usuals" 'tab=usuals'
             xcrun simctl shutdown "$ID"
           }
           shoot medium 'iPhone [0-9]+ Pro \('
           shoot large 'iPhone [0-9]+ Pro Max \('
-          sips -g pixelWidth -g pixelHeight shots/*/*.png || true
-          exit $FAILED
+          sips -g pixelWidth -g pixelHeight shots/*/*.png
       - name: Save screenshots and logs to their own branch
         if: always()
         run: |
           git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           B=screenshots-${{ matrix.mac }}
           git checkout --orphan "$B" && git reset -q && git add -f shots && git commit -qm "Screenshots from the iPhone simulator" && git push -f origin "$B"
+      - name: Tap through it with Maestro
+        # The Intel Macs are too slow for Maestro to read the screen.
+        if: matrix.mac == 'macos-26'
+        timeout-minutes: 15
+        env:
+          MAESTRO_CLI_NO_ANALYTICS: 1
+          MAESTRO_DRIVER_STARTUP_TIMEOUT: 300000
+        run: |
+          ID=$(xcrun simctl list devices available | grep -m1 -E 'iPhone [0-9]+ Pro \(' | grep -oE '[0-9A-F-]{36}')
+          xcrun simctl boot "$ID" && xcrun simctl bootstatus "$ID" -b
+          maestro --device "$ID" test e2e/flow.yaml
