@@ -32,6 +32,8 @@ function fromUrl(url: string | null | undefined): { id: string; change?: number 
   return { id: dish.id, change: dish.changes[n] ? n : undefined };
 }
 
+const toUsuals = (url: string | null | undefined) => /[?&]tab=usuals\b/.test(url ?? '');
+
 export default function App() {
   const [ready, error] = useFonts({ Bricolage_500: BricolageGrotesque_500Medium, Bricolage_700: BricolageGrotesque_700Bold, Bricolage_800: BricolageGrotesque_800ExtraBold });
   useEffect(() => { if (ready || error) SplashScreen.hideAsync().catch(() => {}); }, [ready, error]);
@@ -50,8 +52,8 @@ function Main() {
 
   useEffect(() => { load().then(setSaved); }, []);
   useEffect(() => {
-    Linking.getInitialURL().then((u) => { const t = fromUrl(u); if (t) setOpen(t); }).catch(() => {});
-    const sub = Linking.addEventListener('url', (e) => { const t = fromUrl(e.url); if (t) setOpen(t); });
+    Linking.getInitialURL().then((u) => { const t = fromUrl(u); if (t) setOpen(t); if (toUsuals(u)) setTab('usuals'); }).catch(() => {});
+    const sub = Linking.addEventListener('url', (e) => { const t = fromUrl(e.url); if (t) setOpen(t); if (toUsuals(e.url)) setTab('usuals'); });
     return () => sub.remove();
   }, []);
 
