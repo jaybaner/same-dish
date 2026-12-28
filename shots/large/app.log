@@ -1,0 +1,480 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-28 23:22:12.426 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] termination assertion acquired for io.github.jaybaner.samedish (app not found)
+2026-12-28 23:22:24.033 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] termination assertion released for io.github.jaybaner.samedish (app not found)
+2026-12-28 23:22:24.222 Df SpringBoard[41101:1e243] [com.apple.launchservices:appinstallation] LaunchServices observer: InstallsStarted (
+    "<LSApplicationProxy: 0x600003709140> io.github.jaybaner.samedish file:///Users/runner/Library/Developer/CoreSimulator/Devices/FE35E0E6-E9D0-43D9-B622-8DC82794E7D8/data/Containers/Bundle/Application/2A9F24E1-BF6E-4947-8CB2-203BEE7CD946/SameDish.app/ <io.github.jaybaner.samedish <placeholder >:1>"
+)
+2026-12-28 23:22:24.504 Df SpringBoard[41101:1e243] [com.apple.frontboard.ApplicationLibrary:observer] -[FBSApplicationLibrary applicationInstallsDidStart:] io.github.jaybaner.samedish
+2026-12-28 23:22:24.505 Df SpringBoard[41101:1e243] [com.apple.frontboard.ApplicationLibrary:default] Added placeholder: <SBApplicationPlaceholderProxy: 0x600002c53700; io.github.jaybaner.samedish (Same Dish); LSInstallType: StoreDownload>
+2026-12-28 23:22:24.526 Df SpringBoard[41101:1e219] [com.apple.frontboard.ApplicationLibrary:sb.placeholder] App placeholder proxies added: (
+    "<SBApplicationPlaceholderProxy: 0x600002c53700; io.github.jaybaner.samedish (Same Dish); LSInstallType: StoreDownload>"
+), currentlyKnownExistingPlaceholders: {
+}
+2026-12-28 23:22:24.529 Df SpringBoard[41101:1e219] [com.apple.appinstallation:TransactionLog] io.github.jaybaner.samedish/Unknown Persona:10:0:1:1:Placeholder add BEGIN
+2026-12-28 23:22:24.532 Df SpringBoard[41101:1e23d] [com.apple.launchservices:progress] #LSInstallProgressList add subscriber: <_NSProgressSubscriber: 0x600000ca3810> publishingString: io.github.jaybaner.samedish
+2026-12-28 23:22:24.532 Df SpringBoard[41101:1e23d] [com.apple.launchservices:progress] Subscribing to progress for app io.github.jaybaner.samedish,
+2026-12-28 23:22:24.532 E  SpringBoard[41101:1e23d] [com.apple.frontboard.ApplicationLibrary:placeholder] Non-demoted placeholder for io.github.jaybaner.samedish has no associated NSProgress!
+2026-12-28 23:22:24.584 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Icon] <<SBLeafIcon:0x600003308500 [io.github.jaybaner.samedish]>> Changing active data source: <SBApplicationIcon: 0x600003308500; nodeID: io.github.jaybaner.samedish; bundleID: io.github.jaybaner.samedish>
+2026-12-28 23:22:24.584 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Icon] <<SBLeafIcon:0x600003308500 [io.github.jaybaner.samedish]>> Changing from data souce: (null) to data source:io.github.jaybaner.samedish.
+2026-12-28 23:22:24.587 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Icon] icon model preparing to add icon to designated location: <SBApplicationIcon: 0x600003308500; nodeID: io.github.jaybaner.samedish; bundleID: io.github.jaybaner.samedish>
+2026-12-28 23:22:24.702 Df SpringBoard[41101:1e219] [com.apple.appinstallation:TransactionLog] io.github.jaybaner.samedish/Unknown Persona:10:1:3:1:Created icon for placeholder.
+2026-12-28 23:22:24.724 Df SpringBoard[41101:1e219] [com.apple.frontboard.ApplicationLibrary:sb.placeholder] Placeholders added: (
+    "<SBApplicationPlaceholder: 0x600000c911d0; bundleIdentifier: io.github.jaybaner.samedish; displayName: Same Dish>"
+), modified: (
+), removed: (null)
+2026-12-28 23:22:24.725 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Widgets] handleRemovedDataSource:<SBApplicationPlaceholder: 0x600000c911d0; bundleIdentifier: io.github.jaybaner.samedish; displayName: Same Dish> ofIcon:<SBApplicationIcon: 0x600003308500; nodeID: io.github.jaybaner.samedish; bundleID: io.github.jaybaner.samedish>
+2026-12-28 23:22:24.726 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Icon] <<SBLeafIcon:0x600003308500 [io.github.jaybaner.samedish]>> Changing active data source: <SBApplicationIcon: 0x600003308500; nodeID: io.github.jaybaner.samedish; bundleID: io.github.jaybaner.samedish>
+2026-12-28 23:22:24.726 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Icon] <<SBLeafIcon:0x600003308500 [io.github.jaybaner.samedish]>> Changing from data souce: (null) to data source:io.github.jaybaner.samedish.
+2026-12-28 23:22:24.728 Df SpringBoard[41101:1e219] [com.apple.launchservices:progress] Got progress <NSProgress: io.github.jaybaner.samedish phase=InstallingPlaceholder; state=Finished; finalPhase=Installing; fractionCompleted=0.000000> for app io.github.jaybaner.samedish,
+2026-12-28 23:22:24.805 Df SpringBoard[41101:1e219] [com.apple.appinstallation:TransactionLog] io.github.jaybaner.samedish/Unknown Persona:10:2:3:1:Reloading icon image.
+2026-12-28 23:22:24.806 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] termination assertion acquired for io.github.jaybaner.samedish (app not found)
+2026-12-28 23:22:24.806 Df SpringBoard[41101:1e219] [com.apple.appinstallation:TransactionLog] io.github.jaybaner.samedish/Unknown Persona:10:2:3:1:Reloading icon image.
+2026-12-28 23:22:25.133 Df SpringBoard[41101:1f165] [com.apple.launchservices:appinstallation] LaunchServices observer: MetadataUpdate (
+    "io.github.jaybaner.samedish"
+)
+2026-12-28 23:22:25.802 Df SpringBoard[41101:1f152] [com.apple.launchservices:appinstallation] LaunchServices observer: InstallsStarted (
+    "<LSApplicationProxy: 0x6000037a5500> io.github.jaybaner.samedish file:///Users/runner/Library/Developer/CoreSimulator/Devices/FE35E0E6-E9D0-43D9-B622-8DC82794E7D8/data/Containers/Bundle/Application/2A9F24E1-BF6E-4947-8CB2-203BEE7CD946/SameDish.app/ <io.github.jaybaner.samedish <placeholder >:1>"
+)
+2026-12-28 23:22:26.035 Df SpringBoard[41101:1f152] [com.apple.frontboard.ApplicationLibrary:observer] -[FBSApplicationLibrary applicationInstallsDidStart:] io.github.jaybaner.samedish
+2026-12-28 23:22:26.137 Df SpringBoard[41101:1e243] [com.apple.launchservices:appinstallation] Received applicationsDidInstall:(
+    "<LSApplicationProxy: 0x6000037bd800> io.github.jaybaner.samedish file:///Users/runner/Library/Developer/CoreSimulator/Devices/FE35E0E6-E9D0-43D9-B622-8DC82794E7D8/data/Containers/Bundle/Application/CB1E6FF1-4654-4AD8-8387-B467C63CCD39/SameDish.app/ <io.github.jaybaner.samedish <installed >:0>"
+)
+2026-12-28 23:22:26.201 Df SpringBoard[41101:1e243] [com.apple.appinstallation:TransactionLog] io.github.jaybaner.samedish/Unknown Persona:5:8:3:1:applicationsDidInstall <LSApplicationProxy: 0x6000037a7d80> io.github.jaybaner.samedish file:///Users/runner/Library/Developer/CoreSimulator/Devices/FE35E0E6-E9D0-43D9-B622-8DC82794E7D8/data/Containers/Bundle/Application/CB1E6FF1-4654-4AD8-8387-B467C63CCD39/SameDish.app/ <io.github.jaybaner.samedish <installed >:0>
+2026-12-28 23:22:26.201 Df SpringBoard[41101:1e243] [com.apple.frontboard.ApplicationLibrary:observer] -[FBSApplicationLibrary applicationsDidInstall:] io.github.jaybaner.samedish
+2026-12-28 23:22:26.202 Df SpringBoard[41101:1e243] [com.apple.frontboard.ApplicationLibrary:default] Removed placeholder: <SBApplicationPlaceholderProxy: 0x600002c53700; io.github.jaybaner.samedish (Same Dish); LSInstallType: StoreDownload>
+2026-12-28 23:22:26.205 Df SpringBoard[41101:1e243] [com.apple.frontboard.ApplicationLibrary:default] Added application: <SBApplicationInfo: 0x1031867e0; io.github.jaybaner.samedish (Same Dish)>
+2026-12-28 23:22:26.218 Df SpringBoard[41101:1f152] [com.apple.UserNotifications:DataProviderFactory] [io.github.jaybaner.samedish] Application installed using default data provider
+2026-12-28 23:22:26.218 Df SpringBoard[41101:1f152] [com.apple.UserNotifications:Settings] Getting sectionInfos for section identifiers: {(
+    "io.github.jaybaner.samedish"
+)}
+2026-12-28 23:22:26.219 Df SpringBoard[41101:1f152] [com.apple.UserNotifications:Settings] [{(
+    "io.github.jaybaner.samedish"
+)}] Got section infos [ hasResult: 1 ]
+2026-12-28 23:22:26.351 Df SpringBoard[41101:1e219] [com.apple.launchservices:progress] Unpublishing progress block called for app io.github.jaybaner.samedish
+2026-12-28 23:22:26.357 Df SpringBoard[41101:1f150] [com.apple.launchservices:progress] #LSInstallProgressList remove subscriber: <_NSProgressSubscriber: 0x600000ca3810> publishingString: io.github.jaybaner.samedish
+2026-12-28 23:22:26.370 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] termination assertion released for io.github.jaybaner.samedish (app not found)
+2026-12-28 23:22:26.372 Df SpringBoard[41101:1e219] [com.apple.appinstallation:TransactionLog] io.github.jaybaner.samedish/Unknown Persona:10:2:3:1:Reloading icon image.
+2026-12-28 23:22:26.376 Df SpringBoard[41101:1e219] [com.apple.frontboard.ApplicationLibrary:sb.placeholder] App placeholder proxies installed: (
+    "<SBApplicationPlaceholderProxy: 0x600002c53700; io.github.jaybaner.samedish (Same Dish); LSInstallType: StoreDownload>"
+)
+2026-12-28 23:22:26.376 Df SpringBoard[41101:1e219] [com.apple.appinstallation:TransactionLog] io.github.jaybaner.samedish/Unknown Persona:10:4:1:1:Placeholder remove BEGIN
+2026-12-28 23:22:26.377 Df SpringBoard[41101:1e219] [com.apple.appinstallation:TransactionLog] io.github.jaybaner.samedish/Unknown Persona:10:10:3:1:Application added
+2026-12-28 23:22:26.393 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] Installed apps did change.
+Added: {(
+    "io.github.jaybaner.samedish"
+)}
+Removed: {(
+)}
+Replaced: {(
+)}
+Updated: (null)
+2026-12-28 23:22:26.393 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Widgets] handleRemovedDataSource:<SBApplicationPlaceholder: 0x600000c911d0; bundleIdentifier: io.github.jaybaner.samedish; displayName: Same Dish; progress: 100%; state: Finished> ofIcon:<SBApplicationIcon: 0x600003308500; nodeID: io.github.jaybaner.samedish; bundleID: io.github.jaybaner.samedish>
+2026-12-28 23:22:26.393 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Icon] <<SBLeafIcon:0x600003308500 [io.github.jaybaner.samedish]>> Changing active data source: <SBApplicationIcon: 0x600003308500; nodeID: io.github.jaybaner.samedish; bundleID: io.github.jaybaner.samedish>
+2026-12-28 23:22:26.393 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Icon] <<SBLeafIcon:0x600003308500 [io.github.jaybaner.samedish]>> Changing from data souce: (null) to data source:io.github.jaybaner.samedish.
+2026-12-28 23:22:26.395 Df SpringBoard[41101:1e219] [com.apple.frontboard.ApplicationLibrary:sb.placeholder] Placeholders added: (null), modified: (null), removed: (
+    "<SBApplicationPlaceholder: 0x600000c911d0; bundleIdentifier: io.github.jaybaner.samedish; displayName: Same Dish; progress: 100%; state: Finished>"
+)
+2026-12-28 23:22:26.395 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Widgets] handleRemovedDataSource:<SBApplication: 0x600003d4c870; io.github.jaybaner.samedish> {
+} ofIcon:<SBApplicationIcon: 0x600003308500; nodeID: io.github.jaybaner.samedish; bundleID: io.github.jaybaner.samedish>
+2026-12-28 23:22:26.395 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Icon] <<SBLeafIcon:0x600003308500 [io.github.jaybaner.samedish]>> Changing active data source: <SBApplicationIcon: 0x600003308500; nodeID: io.github.jaybaner.samedish; bundleID: io.github.jaybaner.samedish>
+2026-12-28 23:22:26.395 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Icon] <<SBLeafIcon:0x600003308500 [io.github.jaybaner.samedish]>> Changing from data souce: (null) to data source:io.github.jaybaner.samedish.
+2026-12-28 23:22:26.396 Df SpringBoard[41101:1e243] [com.apple.SplashBoard:FileManifest] Applications were added. Updating launch images for: (
+    "io.github.jaybaner.samedish"
+)
+2026-12-28 23:22:26.401 Df SpringBoard[41101:1e243] [com.apple.SplashBoard:FileManifest] io.github.jaybaner.samedish Manifest is empty; purging everything at /Users/runner/Library/Developer/CoreSimulator/Devices/FE35E0E6-E9D0-43D9-B622-8DC82794E7D8/data/Containers/Data/Application/8F04414C-4301-4723-99CC-86202CF059F2/Library/SplashBoard/Snapshots
+2026-12-28 23:22:26.409 Df SpringBoard[41101:1e243] [com.apple.SplashBoard:Capture] Processing launch request <XBLaunchStateRequest: 0x600002941c00> for app: io.github.jaybaner.samedish.
+2026-12-28 23:22:26.411 Df SpringBoard[41101:1f15b] [com.apple.SplashBoard:Capture] Asynchronously generating image data for request: <XBLaunchStateRequest: 0x600002941c00; groupID: io.github.jaybaner.samedish - {DEFAULT GROUP}; statusBar: normal; refSize: {440, 956}; orientation: Portrait; userInterfaceStyle: Light>
+2026-12-28 23:22:26.422 E  SpringBoard[41101:1f15b] [com.apple.SplashBoard:Capture] Resource validation error: Security error -67056 reading resource from bundle: file:///Users/runner/Library/Developer/CoreSimulator/Devices/FE35E0E6-E9D0-43D9-B622-8DC82794E7D8/data/Containers/Bundle/Application/CB1E6FF1-4654-4AD8-8387-B467C63CCD39/SameDish.app/SplashScreen.storyboardc/EXPO-VIEWCONTROLLER-1-view-EXPO-ContainerView.nib, io.github.jaybaner.samedish v1
+2026-12-28 23:22:26.423 E  SpringBoard[41101:1f15b] [com.apple.SplashBoard:Capture] Snapshot generation resulted in an error with code: 11 for app bundleID: io.github.jaybaner.samedish
+2026-12-28 23:22:26.423 E  SpringBoard[41101:1f15b] [com.apple.SplashBoard:Capture] Noting that the application io.github.jaybaner.samedish has a bad launch image until it is updated.
+2026-12-28 23:22:27.456 Df SpringBoard[41101:1f165] [com.apple.SplashBoard:FileManifest] <XBApplicationSnapshotManifestImpl: 0x600002c54d00> [io.github.jaybaner.samedish] We don't have any snapshots, so we're clearing our manifest data.
+2026-12-28 23:22:34.010 Df SpringBoard[41101:1f15e] [com.apple.launchservices:progress] #LSInstallProgressList add subscriber: <_NSProgressSubscriber: 0x600000d25110> publishingString: io.github.jaybaner.samedish
+2026-12-28 23:22:34.018 Df SpringBoard[41101:1f15e] [com.apple.launchservices:progress] Subscribing to progress for app io.github.jaybaner.samedish,
+2026-12-28 23:23:24.883 Df SpringBoard[41101:1e268] [com.apple.FrontBoard:Common] [FBSystemService][0xab14] Received request to open "io.github.jaybaner.samedish" from CoreSimulatorBr:41064.
+2026-12-28 23:23:24.883 Df SpringBoard[41101:1e268] [com.apple.FrontBoard:Common] [FBSystemService][0xab14] Activation request for io.github.jaybaner.samedish contained LSCacheGUID D9BE4478-1CA5-411C-AFB7-902CCA372005 and LSSequenceNumber 676.
+2026-12-28 23:23:24.884 Df SpringBoard[41101:1e219] [com.apple.FrontBoard:Common] [FBSystemService][0xab14] Activation request for io.github.jaybaner.samedish will wait 10.00s for app availability, with retry every 2.00s.
+2026-12-28 23:23:24.884 Df SpringBoard[41101:1e219] [com.apple.FrontBoard:Common] [FBSystemService][0xab14] Attempting activation of io.github.jaybaner.samedish with {UUID: D9BE4478-1CA5-411C-AFB7-902CCA372005, Sequence: 676} vs {UUID: D9BE4478-1CA5-411C-AFB7-902CCA372005, Sequence: 676}
+2026-12-28 23:23:24.884 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Workspace] Received trusted open application request for "io.github.jaybaner.samedish" from <FBProcess: 0x10a581f60; osservice<com.apple.CoreSimulator.bridge>:41064(v147FE)>.
+2026-12-28 23:23:24.915 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] Executing request: <SBMainWorkspaceTransitionRequest: 0x600003339360; eventLabel: OpenApplication(sceneID:io.github.jaybaner.samedish-default)ForRequester(CoreSimulatorBr.41064); display: Main; source: FBSystemService>
+2026-12-28 23:23:24.917 Df SpringBoard[41101:1e219] [com.apple.FrontBoard:Common] [FBWorkspaceEvent] Executing: <FBWorkspaceEvent: 0x6000002528e0; OpenApplication(sceneID:io.github.jaybaner.samedish-default)ForRequester(CoreSimulatorBr.41064)>
+2026-12-28 23:23:24.928 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:TraitsArbiter] [SwitcherOrientation] outSwitcherOrientation: portrait (1), outElementsOrientations: {
+    "sceneID:io.github.jaybaner.samedish-default" = 1;
+}
+2026-12-28 23:23:24.930 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Transaction] Running <SBAppToAppWorkspaceTransaction: 0x1035846a0> for transition request:
+<SBMainWorkspaceTransitionRequest: 0x600003339360; eventLabel: OpenApplication(sceneID:io.github.jaybaner.samedish-default)ForRequester(CoreSimulatorBr.41064); display: Main; source: FBSystemService> {
+    applicationContext = <SBWorkspaceApplicationSceneTransitionContext: 0x103195100; background: NO> entities = {
+        SBLayoutRolePrimary = <SBDeviceApplicationSceneEntity: 0x6000021e2b70; ID: sceneID:io.github.jaybaner.samedish-default; layoutRole: primary>;
+    };
+}
+2026-12-28 23:23:24.932 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] Generating initialization context on main thread for: io.github.jaybaner.samedish
+2026-12-28 23:23:24.933 Df SpringBoard[41101:1e358] [com.apple.FrontBoard:Process] Asked to bootstrap a new process with identity: app<io.github.jaybaner.samedish((null))>
+2026-12-28 23:23:24.933 Df SpringBoard[41101:1e358] [com.apple.FrontBoard:Process] Creating process (sync=true) with identity: app<io.github.jaybaner.samedish((null))>
+2026-12-28 23:23:24.934 Df SpringBoard[41101:1e358] [com.apple.FrontBoard:ProcessWorkspace] Created <FBWorkspace: 0x600003035050; <FBApplicationProcess: 0x1182699e0; app<io.github.jaybaner.samedish>:<invalid>>>
+2026-12-28 23:23:24.934 Df SpringBoard[41101:1e358] [com.apple.FrontBoard:Process] Bootstrapping app<io.github.jaybaner.samedish> with intent foreground-interactive
+2026-12-28 23:23:24.948 E  SpringBoard[41101:1e219] [com.apple.SplashBoard:Capture] Snapshot generation request for bundleID: io.github.jaybaner.samedish rejected due to the app being denylisted.
+2026-12-28 23:23:24.968 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:AppSwitcher] <SBFullScreenSwitcherLiveContentOverlayCoordinator: 0x600002d2cc00> Adding SwitcherScene overlay for: <SBAppLayout: 0x600002c6a400; primary: io.github.jaybaner.samedish:default; environment: main>, animated: NO
+2026-12-28 23:23:24.973 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:ZStack] _updatePreferences <Switcher>: {
+    activationPolicyForParticipantsBelow: AtMostBG;
+    homeAffordanceDrawingSuppression: Default;
+    associatedSceneIdentifiersToSuppressInSystemAperture: (
+        sceneID:io.github.jaybaner.samedish-default
+    );
+    associatedBundleIdentifiersToSuppressInSystemAperture: (
+        io.github.jaybaner.samedish
+    );
+    allowsDimmingWhenForegroundInactive: No;
+}
+2026-12-28 23:23:24.977 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:SystemApertureController] Invalidating promoted elements with coversheet suppression NO liquid detection suppression NO proximity reader suppression NO system chrome suppression NO bundleIDs {(
+    "io.github.jaybaner.samedish"
+)} sceneIds {(
+    "sceneID:io.github.jaybaner.samedish-default"
+)}
+2026-12-28 23:23:24.978 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:ZStack] Resolved Stack (update(Switcher)) [
+    Highest: ⬇ ,
+    SystemAperture: ⬇ ,
+    HUD: ⬇ ,
+    TransientOverlayPresentation: ⬇ ,
+    CoverSheet: ⬇ ,
+    Switcher: ownsHomeGesture; FGActive; homeAffordanceDrawingSuppressed: Y->N; suppressedBundles: (none)->io.github.jaybaner.samedish; suppressedScenes: 0->1,
+    HomeScreen: FGActive->BG
+]
+2026-12-28 23:23:24.980 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:TraitsArbiter] [DeviceSceneHandle] Did set interfaceOrientation[1] on scene with identifier[sceneID:io.github.jaybaner.samedish-default]
+2026-12-28 23:23:24.981 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:ContinuitySession] modifying scene setting userInterfaceStyle to Light displayIdentity: Main forSceneManagers: Main <SBDeviceApplicationSceneHandle: 0x103223640; sceneID: sceneID:io.github.jaybaner.samedish-default; scenePointer: 0x0>
+2026-12-28 23:23:24.986 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] No capture application found for the io.github.jaybaner.samedish, launchCameraCapture: NO, isCaptureApplication: NO
+2026-12-28 23:23:24.992 Df SpringBoard[41101:1e219] [com.apple.FrontBoard:Process] Asked to bootstrap a new process with identity: app<io.github.jaybaner.samedish((null))>
+2026-12-28 23:23:24.992 Df SpringBoard[41101:1e219] [com.apple.FrontBoard:Process] Did not create a new process: A pending process for app<io.github.jaybaner.samedish((null))> already exists.
+2026-12-28 23:23:27.248 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:TraitsArbiter] [SwitcherOrientation] outSwitcherOrientation: portrait (1), outElementsOrientations: {
+    "sceneID:io.github.jaybaner.samedish-default" = 1;
+}
+2026-12-28 23:23:27.258 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:TraitsArbiter] [SwitcherOrientation] outSwitcherOrientation: portrait (1), outElementsOrientations: {
+    "sceneID:io.github.jaybaner.samedish-default" = 1;
+}
+2026-12-28 23:23:27.400 Df SpringBoard[41101:1e358] [com.apple.FrontBoard:Process] [app<io.github.jaybaner.samedish>:44448] Bootstrap success!
+2026-12-28 23:23:27.401 Df SpringBoard[41101:1e358] [com.apple.runningboard:process] Hit the server for a process handle 1e4d604c0000ada0 that resolved to: [app<io.github.jaybaner.samedish((null))>:44448]
+2026-12-28 23:23:27.401 Df SpringBoard[41101:1e358] [com.apple.FrontBoard:Process] [app<io.github.jaybaner.samedish>:44448] Setting process task state to: Running
+2026-12-28 23:23:27.401 Df SpringBoard[41101:1e358] [com.apple.FrontBoard:Process] [app<io.github.jaybaner.samedish>:44448] Setting process visibility to: Foreground
+2026-12-28 23:23:27.401 Df SpringBoard[41101:1e358] [com.apple.FrontBoard:ProcessWorkspace] [app<io.github.jaybaner.samedish>:44448] Registering event dispatcher after bootstrap
+2026-12-28 23:23:27.402 Df SpringBoard[41101:1e358] [com.apple.FrontBoard:ProcessWorkspace] [app<io.github.jaybaner.samedish>:44448] Initial launch state: FV-Focal[100].
+2026-12-28 23:23:27.402 Df SpringBoard[41101:1e358] [com.apple.runningboard:process] Starting death monitoring for handle [app<io.github.jaybaner.samedish((null))>:44448]
+2026-12-28 23:23:27.402 Df SpringBoard[41101:1e358] [com.apple.FrontBoard:Process] Adding: <FBApplicationProcess: 0x1182699e0; app<io.github.jaybaner.samedish>:44448(v161FD)>
+2026-12-28 23:23:27.410 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] Returning cached initialization context for io.github.jaybaner.samedish
+2026-12-28 23:23:27.411 Df SpringBoard[41101:1e219] [com.apple.FrontBoard:ProcessScene] [0x6000037cf240:(FBSceneManager):sceneID:io.github.jaybaner.samedish-default] Initialized with connection: 0x600000c97420.
+2026-12-28 23:23:27.411 Df SpringBoard[41101:1e219] [com.apple.FrontBoard:ProcessWorkspace] [app<io.github.jaybaner.samedish>:44448] Registered new scene: <FBUIApplicationWorkspaceScene: 0x6000037cf240; (FBSceneManager):sceneID:io.github.jaybaner.samedish-default> (fromRemnant = 0)
+2026-12-28 23:23:27.411 Df SpringBoard[41101:1e219] [com.apple.FrontBoard:Scene] [(FBSceneManager):sceneID:io.github.jaybaner.samedish-default][1] Scene activated.
+2026-12-28 23:23:27.411 Df SpringBoard[41101:1e35c] [com.apple.FrontBoard:ProcessWorkspace] [app<io.github.jaybaner.samedish>:44448] Workspace interruption policy did change: reconnect
+2026-12-28 23:23:27.412 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:AppProtection] <BSCompoundAssertion:0x6000017c1ac0> (SBApplicationAppProtectionAssistant: 0x6000017c25c0 - io.github.jaybaner.samedish) acquire for reason:NULL scene acq:0x60000025e8c0 count:1
+2026-12-28 23:23:27.412 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:AppProtection] Informing <APSystemAppOutlet: 0x600000cc5f80> that <APApplication: io.github.jaybaner.samedish> will become foreground visible
+2026-12-28 23:23:27.412 Df SpringBoard[41101:1e219] [com.apple.appprotection:framework] scene will become FG visible for <APApplication: io.github.jaybaner.samedish>
+2026-12-28 23:23:27.412 Df SpringBoard[41101:1e219] [com.apple.appprotection:framework] auth result for <APApplication: io.github.jaybaner.samedish>: true (null)
+2026-12-28 23:23:27.412 Df SpringBoard[41101:1e219] [com.apple.UIKit:KBProxyForwarding] <StateMachine:0x600001859d00> Created with presentation environment: <0x600000d5ecd0:<_UISceneKeyboardProxyLayerForwardingPresentationScene: 0x600000d5ecd0> Tracking scene: <FBScene: 0x600003e50200; FBSceneManager:sceneID:io.github.jaybaner.samedish-default>>
+2026-12-28 23:23:27.415 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:KeyboardFocus] [coordinator] didAddExternalForegroundApplicationSceneHandle pid:44448 scene:com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default now:<recentPIDs: [44448]; recentSceneIdentityTokensByPID: {44448: [com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default]}>
+2026-12-28 23:23:27.416 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:KeyboardFocus] [com.apple.springboard] didAddExternalForegroundApplicationSceneHandle pid:44448 scene:com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default now:<recentPIDs: [44448]; recentSceneIdentityTokensByPID: {44448: [com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default]}>
+2026-12-28 23:23:27.418 Df SpringBoard[41101:1e219] [com.apple.UIKit:SceneDeactivation] Now tracking: <FBScene: 0x600003e50200; FBSceneManager:sceneID:io.github.jaybaner.samedish-default>
+2026-12-28 23:23:27.419 Df SpringBoard[41101:1e219] [com.apple.UIKit:SceneDeactivation] [sceneID:io.github.jaybaner.samedish-default] Setting deactivation reasons to: 'systemAnimation' for reason: scene settings update - settings are eligible for deactivation reasons.
+2026-12-28 23:23:27.420 Df SpringBoard[41101:1e219] [com.apple.FrontBoard:Scene] [(FBSceneManager):sceneID:io.github.jaybaner.samedish-default] scene content state changed: preparing
+2026-12-28 23:23:27.421 Df SpringBoard[41101:1e35c] [com.apple.FrontBoard:ProcessScene] [0x6000037cf240:(FBSceneManager):sceneID:io.github.jaybaner.samedish-default] Scene lifecycle state did change: Foreground
+2026-12-28 23:23:27.422 Df SpringBoard[41101:1e35c] [com.apple.FrontBoard:ProcessScene] [0x6000037cf240:(FBSceneManager):sceneID:io.github.jaybaner.samedish-default] Scene state did change: FV-Focal[100].
+2026-12-28 23:23:27.433 Df SpringBoard[41101:1e35c] [com.apple.FrontBoard:ProcessWorkspace] [app<io.github.jaybaner.samedish>:44448] Workspace state did change: XX-None[0] --> FV-Focal[100] (assertion acquired).
+2026-12-28 23:23:27.440 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:AppSwitcher] [Main (EmbeddedDisplay)] dispatch event:
+<SBTransitionSwitcherModifierEvent: 0x118273730; type: MainTransition; transitionID: DC22D113-2F74-4859-8DF4-E44103574F99; phase: Prepare; animated: YES; fromAppLayout: 0x0; toAppLayout: <SBAppLayout: 0x600002c6a400; primary: io.github.jaybaner.samedish:default; environment: main>; fromEnvironmentMode: home-screen; toEnvironmentMode: application; fromSpaceConfiguration: undefined; toSpaceConfiguration: full; pendingTermination: {(
+)}; morphingPIPLayoutRole: undefined; previousDesktopItems: {(
+)}>
+2026-12-28 23:23:27.455 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:AppSwitcher] [Main (EmbeddedDisplay)] handle response:
+<SBSwitcherModifierEventResponse: 0x600000d62040> {
+    <SBSwitcherModifierEventResponse: 0x600000d636c0> {
+	    <SBSwitcherModifierEventResponse: 0x600000d63f30> {
+		    <SBTimerEventSwitcherEventResponse: 0x600000d63210; delay: 0.240000; reason: kSBTransitionModifierInvalidateAsyncRenderingReason>;
+		    <SBInvalidateAdjustedAppLayoutsSwitcherEventResponse: 0x600000d63690>;
+		};
+	    <SBTimerEventSwitcherEventResponse: 0x600000d631e0; delay: 0.060000; reason: kSBFullScreenToHomeCornerRadiusDelayReason>;
+	};
+    <SBSwitcherModifierEventResponse: 0x600000d633f0> {
+	    <SBUpdateLayoutSwitcherEventResponse: 0x600001863e80; updateVisibleItems; layout; style; mode: None>;
+	    <SBRequestFolderSnapshotsSwitcherEventResponse: 0x600000d60ed0; snapshotRequested: YES>;
+	    <SBIconOverlayVisibilitySwitcherEventResponse: 0x600001862180; visible: YES; appLayout: <SBAppLayout: 0x600002c6a400; primary: io.github.jaybaner.samedish:default; environment: main>>;
+	    <SBIconViewVisibili
+2026-12-28 23:23:27.474 Df SpringBoard[41101:1e268] [com.apple.runningboard:monitor] Received state update for 44448 (app<io.github.jaybaner.samedish((null))>, running-active-Visible
+2026-12-28 23:23:27.541 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:KeyboardFocus] [com.apple.springboard] coalition says I have focus; enforcing policy: {
+    keyboardFocusTarget: <com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default pid:44448>;
+    selectionPolicy: KeyboardArbiter;
+    shouldSuppressRemoteDeferring: 0;
+}
+2026-12-28 23:23:27.541 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:KeyboardFocus] rules: (keyboardFocus) outbound target changed from:(null) to <com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default pid:44448>
+2026-12-28 23:23:27.541 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:KeyboardFocus] rules: (keyboardFocus) defer (<com.apple.frontboard.systemappservices/FBSceneManager:com.apple.springboard pid:41101>) -> <com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default pid:44448>
+2026-12-28 23:23:27.541 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:KeyboardFocus] [coordinator] new enforced policy: {
+    keyboardFocusTarget: <com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default pid:44448>;
+    selectionPolicy: KeyboardArbiter;
+    shouldSuppressRemoteDeferring: 0;
+}
+2026-12-28 23:23:27.542 Df SpringBoard[41101:1e24f] [com.apple.runningboard:monitor] Received state update for 44448 (app<io.github.jaybaner.samedish((null))>, running-active-Visible
+2026-12-28 23:23:27.543 Df SpringBoard[41101:1e35c] [com.apple.KeyboardArbiter:Events] set currentFocus PID:44448 sceneIdentity:io.github.jaybaner.samedish-default
+2026-12-28 23:23:27.733 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:AppSwitcher] [Main (EmbeddedDisplay)] dispatch event:
+<SBTransitionSwitcherModifierEvent: 0x10a579080; type: MainTransition; transitionID: DC22D113-2F74-4859-8DF4-E44103574F99; phase: Animate; animated: YES; fromAppLayout: 0x0; toAppLayout: <SBAppLayout: 0x600002c6a400; primary: io.github.jaybaner.samedish:default; environment: main>; fromEnvironmentMode: home-screen; toEnvironmentMode: application; fromSpaceConfiguration: undefined; toSpaceConfiguration: full; pendingTermination: {(
+)}; morphingPIPLayoutRole: undefined; previousDesktopItems: {(
+)}>
+2026-12-28 23:23:27.763 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] Application process state changed for io.github.jaybaner.samedish: <SBApplicationProcessState: 0x600000275cc0; pid: 44448; taskState: Running; visibility: Foreground>
+2026-12-28 23:23:27.768 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] Returning cached initialization context for io.github.jaybaner.samedish
+2026-12-28 23:23:27.792 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:KeyboardFocus] rules: (scene setting) ADDED keyboardFocus environment to scene: sceneID:io.github.jaybaner.samedish-default
+2026-12-28 23:23:27.793 Df SpringBoard[41101:1e219] [com.apple.UIKit:SceneDeactivation] [sceneID:io.github.jaybaner.samedish-default] Setting deactivation reasons to: '(none)' for reason: updateAllScenesForBand - Assertion removed.
+2026-12-28 23:23:28.096 Df SpringBoard[41101:1f15b] [com.apple.UserNotifications:Settings] [io.github.jaybaner.samedish] Foreground app will not request ephemeral notifications isAppClip: NO wantsEphemeral notifications: NO
+2026-12-28 23:23:28.196 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:AppSwitcher] [Main (EmbeddedDisplay)] dispatch event:
+<SBTransitionSwitcherModifierEvent: 0x118196890; type: MainTransition; transitionID: DC22D113-2F74-4859-8DF4-E44103574F99; phase: Complete; animated: YES; fromAppLayout: 0x0; toAppLayout: <SBAppLayout: 0x600002c6a400; primary: io.github.jaybaner.samedish:default; environment: main>; fromEnvironmentMode: home-screen; toEnvironmentMode: application; fromSpaceConfiguration: undefined; toSpaceConfiguration: full; pendingTermination: {(
+)}; morphingPIPLayoutRole: undefined; previousDesktopItems: {(
+)}>
+2026-12-28 23:23:28.197 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:AppSwitcher] [Main (EmbeddedDisplay)] handle response:
+<SBSwitcherModifierEventResponse: 0x600000c8ec10> {
+    <SBPreemptAnimationSwitcherEventResponse: 0x600000cc0450>;
+    <SBSwitcherModifierEventResponse: 0x600000c90960> {
+	    <SBInvalidateAdjustedAppLayoutsSwitcherEventResponse: 0x600000ca17d0>;
+	    <SBSwitcherModifierEventResponse: 0x600000ca36c0> {
+		    <SBRequestFolderSnapshotsSwitcherEventResponse: 0x600000c95860; snapshotRequested: NO>;
+		    <SBIconOverlayVisibilitySwitcherEventResponse: 0x600001858e40; visible: NO; appLayout: <SBAppLayout: 0x600002c6a400; primary: io.github.jaybaner.samedish:default; environment: main>>;
+		    <SBIconViewVisibilitySwitcherEventResponse: 0x60000213eee0; visible: YES; animationSettings: 0x0; appLayout: <SBAppLayout: 0x600002c6a400; primary: io.github.jaybaner.samedish:default; environment: main>>;
+		    <SBMatchMoveToIconViewSwitcherEventResponse: 0x60000269d3e0; active: NO; appLayout: <SBAppLayout: 0x600002c6a400; primary: io.github.jaybaner.samedish:default; environment: main>>;
+2026-12-28 23:23:28.396 Df SameDish[44448:208a7] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-28 23:23:28.399 Df SameDish[44448:208cd] [com.apple.xpc:connection] [0x103808800] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-28 23:23:28.405 Df SameDish[44448:208cd] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-28 23:23:28.405 Df SameDish[44448:208cd] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-28 23:23:28.405 Df SameDish[44448:208cd] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x60000210ed50>
+2026-12-28 23:23:28.405 Df SameDish[44448:208cd] [com.apple.runningboard:connection] Initializing connection
+2026-12-28 23:23:28.405 Df SameDish[44448:208cd] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-28 23:23:28.406 Df SameDish[44448:208cd] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-28 23:23:28.406 Df SameDish[44448:208cd] [com.apple.xpc:connection] [0x103a04cf0] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-28 23:23:28.406 Df SameDish[44448:208d1] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-28 23:23:28.407 Df SameDish[44448:208d0] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+2026-12-28 23:23:28.407 Df SameDish[44448:208d0] [com.apple.xpc:connection] [0x103906150] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-28 23:23:28.409 Df SameDish[44448:208d1] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-28 23:23:28.412 A  SameDish[44448:208d5] (RunningBoardServices) didChangeInheritances
+2026-12-28 23:23:28.414 A  SameDish[44448:208cf] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-28 23:23:28.418 Df SameDish[44448:208d1] [com.apple.runningboard:connection] Identity resolved as app<io.github.jaybaner.samedish((null))>
+2026-12-28 23:23:28.418 Df SpringBoard[41101:1f15e] [com.apple.SpringBoard:Common] Fetching initialization context for: io.github.jaybaner.samedish
+2026-12-28 23:23:28.418 Df SpringBoard[41101:1f15e] [com.apple.SpringBoard:Common] Returning cached initialization context for io.github.jaybaner.samedish
+2026-12-28 23:23:28.418 Df SpringBoard[41101:1f15e] [com.apple.SpringBoard:Common] Returning cached initialization context for io.github.jaybaner.samedish
+2026-12-28 23:23:28.419 Df SameDish[44448:208cd] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000210ed50>
+2026-12-28 23:23:28.419 Df SameDish[44448:208cd] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000170c440>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1657 (elapsed = 0).
+2026-12-28 23:23:28.419 Df SameDish[44448:208a7] [com.apple.UIKit:Application] Deactivation reason added: 10; deactivation reasons: 0 -> 1024; animating application lifecycle event: 0
+2026-12-28 23:23:28.419 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
+2026-12-28 23:23:28.420 Df SameDish[44448:208a7] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.open
+2026-12-28 23:23:28.420 Df SameDish[44448:208a7] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
+2026-12-28 23:23:28.420 Df SameDish[44448:208a7] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
+2026-12-28 23:23:28.421 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
+2026-12-28 23:23:28.421 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
+2026-12-28 23:23:28.422 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
+2026-12-28 23:23:28.422 Df SameDish[44448:208a7] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x60000020ec80; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
+2026-12-28 23:23:28.422 Df SameDish[44448:208a7] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600003004240 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
+2026-12-28 23:23:28.422 Df SameDish[44448:208a7] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600003004240 com.apple.frontboard.systemappservices> sent handshake
+2026-12-28 23:23:28.422 Df SpringBoard[41101:1e245] [com.apple.FrontBoard:ProcessWorkspace] [app<io.github.jaybaner.samedish>:44448] Connection established.
+2026-12-28 23:23:28.422 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
+2026-12-28 23:23:28.422 Df SpringBoard[41101:1e245] [com.apple.FrontBoard:ProcessWorkspace] [app<io.github.jaybaner.samedish>:44448] created proxy of <BSXPCServiceConnectionProxy<FBSWorkspaceServiceServerInterface>: 0x6000029fd0a0>
+2026-12-28 23:23:28.422 Df SameDish[44448:208a7] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x600000212140>
+2026-12-28 23:23:28.422 Df SpringBoard[41101:1e245] [com.apple.FrontBoard:Process] [app<io.github.jaybaner.samedish>:44448] Connection to remote process established!
+2026-12-28 23:23:28.423 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
+2026-12-28 23:23:28.423 Df SpringBoard[41101:1e245] [com.apple.FrontBoard:ProcessScene] [0x6000037cf240:(FBSceneManager):sceneID:io.github.jaybaner.samedish-default] Sending scene action [Logical Activate][0x7132] to process 0x1182699e0 (watchdog: 598.98s)
+2026-12-28 23:23:28.423 Df SpringBoard[41101:1e245] [com.apple.FrontBoard:ProcessScene] [0x6000037cf240:(FBSceneManager):sceneID:io.github.jaybaner.samedish-default] Sending scene create.
+2026-12-28 23:23:28.423 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
+2026-12-28 23:23:28.424 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
+2026-12-28 23:23:28.424 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
+2026-12-28 23:23:28.424 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] Application process state changed for io.github.jaybaner.samedish: <SBApplicationProcessState: 0x600000379000; pid: 44448; taskState: Running; visibility: Foreground>
+2026-12-28 23:23:28.424 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
+2026-12-28 23:23:28.425 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
+2026-12-28 23:23:28.426 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
+2026-12-28 23:23:28.427 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
+2026-12-28 23:23:28.427 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
+2026-12-28 23:23:28.427 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
+2026-12-28 23:23:28.427 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
+2026-12-28 23:23:28.428 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
+2026-12-28 23:23:28.428 Df SameDish[44448:208a7] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x103a067e0> for initial
+2026-12-28 23:23:28.429 Df SameDish[44448:208a7] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x103a067e0> for CADisplay KVO
+2026-12-28 23:23:28.430 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
+2026-12-28 23:23:28.430 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
+2026-12-28 23:23:28.430 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
+2026-12-28 23:23:28.431 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
+2026-12-28 23:23:28.431 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
+2026-12-28 23:23:28.432 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
+2026-12-28 23:23:28.432 Df SameDish[44448:208cd] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
+2026-12-28 23:23:28.435 Df SameDish[44448:208a7] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-12-28 23:23:28.436 Df SameDish[44448:208a7] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-12-28 23:23:28.445 Df SameDish[44448:208a7] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-28 23:23:28.446 Df SameDish[44448:208a7] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-28 23:23:28.446 Df SameDish[44448:208a7] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-28 23:23:28.446 Df SameDish[44448:208a7] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-28 23:23:28.448 Df SameDish[44448:208a7] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1024 -> 3072; animating application lifecycle event: 0
+2026-12-28 23:23:28.450 Df SameDish[44448:208a7] (UIKitCore) You've implemented -[<UIApplicationDelegate> application:performFetchWithCompletionHandler:], but you still need to add "fetch" to the list of your supported UIBackgroundModes in your Info.plist.
+2026-12-28 23:23:28.451 Df SameDish[44448:208a7] (UIKitCore) You've implemented -[<UIApplicationDelegate> application:didReceiveRemoteNotification:fetchCompletionHandler:], but you still need to add "remote-notification" to the list of your supported UIBackgroundModes in your Info.plist.
+2026-12-28 23:23:28.455 Df SameDish[44448:208a7] (React) _setUpFeatureFlags called with release level 2
+2026-12-28 23:23:28.459 Df SameDish[44448:208d6] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-28 23:23:28.460 Df SameDish[44448:208d6] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-28 23:23:28.461 Df SpringBoard[41101:1e245] [com.apple.FrontBoard:ProcessWorkspace] received incoming handshake : process=<FBApplicationProcess: 0x1182699e0; app<io.github.jaybaner.samedish>:44448(v161FD); taskState: Running; visibility: Foreground> remote=<BSAuditToken: 0x60000172de80; AUID: 501; EUID: 501; EGID: 20; RUID: 501; RGID: 20; PID: 44448; ASID: 100013; PIDVersion: 90621> remnants=0
+2026-12-28 23:23:28.461 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x600000243480-com.apple.SpringBoard.SceneWorkspace.PrototypeTools] client did connect with handshake: <FBSceneClientHandshake:0x600000367dc0; [app<io.github.jaybaner.samedish((null))>:44448] remnants=0>
+2026-12-28 23:23:28.461 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024a840-com.apple.SpringBoard.SceneWorkspace.DruidUI] client did connect with handshake: <FBSceneClientHandshake:0x600000367dc0; [app<io.github.jaybaner.samedish((null))>:44448] remnants=0>
+2026-12-28 23:23:28.461 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024b2a0-com.apple.SpringBoard.SceneWorkspace.FullKeyboardAccessUI] client did connect with handshake: <FBSceneClientHandshake:0x600000269360; [app<io.github.jaybaner.samedish((null))>:44448] remnants=0>
+2026-12-28 23:23:28.461 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x6000002503c0-com.apple.SpringBoard.SceneWorkspace.AudioHUD] client did connect with handshake: <FBSceneClientHandshake:0x600000364dc0; [app<io.github.jaybaner.samedish((null))>:44448] remnants=0>
+2026-12-28 23:23:28.461 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x600000250240-com.apple.SpringBoard.SceneWorkspace.PerfPowerHUD] client did connect with handshake: <FBSceneClientHandshake:0x600000268080; [app<io.github.jaybaner.samedish((null))>:44448] remnants=0>
+2026-12-28 23:23:28.461 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024ac20-com.apple.SpringBoard.SceneWorkspace.InputUI] client did connect with handshake: <FBSceneClientHandshake:0x600000367400; [app<io.github.jaybaner.samedish((null))>:44448] remnants=0>
+2026-12-28 23:23:28.462 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x600000250540-com.apple.SpringBoard.SceneWorkspace.GlitchHUD] client did connect with handshake: <FBSceneClientHandshake:0x600000269260; [app<io.github.jaybaner.samedish((null))>:44448] remnants=0>
+2026-12-28 23:23:28.462 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024b420-com.apple.SpringBoard.SceneWorkspace.AssistiveTouchUI] client did connect with handshake: <FBSceneClientHandshake:0x600000364240; [app<io.github.jaybaner.samedish((null))>:44448] remnants=0>
+2026-12-28 23:23:28.462 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024aa60-com.apple.SpringBoard.SceneWorkspace.OverlayUI] client did connect with handshake: <FBSceneClientHandshake:0x6000002680c0; [app<io.github.jaybaner.samedish((null))>:44448] remnants=0>
+2026-12-28 23:23:28.462 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024e580-com.apple.SpringBoard.SceneWorkspace.VoiceControlUI] client did connect with handshake: <FBSceneClientHandshake:0x600000367440; [app<io.github.jaybaner.samedish((null))>:44448] remnants=0>
+2026-12-28 23:23:28.462 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x600000250080-com.apple.SpringBoard.SceneWorkspace.EyedropperUI] client did connect with handshake: <FBSceneClientHandshake:0x600000268160; [app<io.github.jaybaner.samedish((null))>:44448] remnants=0>
+2026-12-28 23:23:28.462 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x600000242c80-com.apple.SpringBoard.SceneWorkspace.InternalPerfPowerHUD] client did connect with handshake: <FBSceneClientHandshake:0x6000003676a0; [app<io.github.jaybaner.samedish((null))>:44448] remnants=0>
+2026-12-28 23:23:28.462 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x600000240aa0-com.apple.SpringBoard.SceneWorkspace.Moments] client did connect with handshake: <FBSceneClientHandshake:0x600000268060; [app<io.github.jaybaner.samedish((null))>:44448] remnants=0>
+2026-12-28 23:23:28.462 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024e640-com.apple.SpringBoard.SceneWorkspace.AccessibilityUIServerUI] client did connect with handshake: <FBSceneClientHandshake:0x600000367520; [app<io.github.jaybaner.samedish((null))>:44448] remnants=0>
+2026-12-28 23:23:28.462 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] SceneWorkspaceDelegate[0x60000024e7e0-com.apple.SpringBoard.SceneWorkspace.LiveTranscriptionUI] client did connect with handshake: <FBSceneClientHandshake:0x6000002683c0; [app<io.github.jaybaner.samedish((null))>:44448] remnants=0>
+2026-12-28 23:23:28.466 Df SameDish[44448:208a7] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3072 -> 2048; animating application lifecycle event: 0
+2026-12-28 23:23:28.467 Df SameDish[44448:208a7] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+2026-12-28 23:23:28.467 Df SameDish[44448:208a7] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+2026-12-28 23:23:28.468 Df SameDish[44448:208a7] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+2026-12-28 23:23:28.473 Df SameDish[44448:208d6] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
+2026-12-28 23:23:28.473 Df SameDish[44448:208a7] [com.apple.xpc:connection] [0x103808910] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-28 23:23:28.474 Df SameDish[44448:208d6] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
+2026-12-28 23:23:28.474 Df SameDish[44448:208d6] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-28 23:23:28.500 Df SameDish[44448:208a7] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-28 23:23:28.500 Df SameDish[44448:208a7] [com.apple.xpc:connection] [0x103809c90] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-28 23:23:28.506 Df SameDish[44448:208d6] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-12-28 23:23:28.511 Df SameDish[44448:208a7] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Persistent SceneSession Map Update, expirationHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-28 23:23:28.512 Df SameDish[44448:208a7] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x60000210ed50>
+2026-12-28 23:23:28.512 Df SameDish[44448:208a7] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000210ed50>
+2026-12-28 23:23:28.512 Df SameDish[44448:208a7] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000171be00>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 1657 (elapsed = 0).
+2026-12-28 23:23:28.513 Df SameDish[44448:208a7] [com.apple.UIKit:Application] Deactivation reason added: 5; deactivation reasons: 2048 -> 2080; animating application lifecycle event: 1
+2026-12-28 23:23:28.514 Df SameDish[44448:208a7] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x103a0bee0> (0109867A-6229-4EEB-9084-E48E383B0239)
+2026-12-28 23:23:28.517 Df SameDish[44448:208a7] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a0bee0> (0109867A-6229-4EEB-9084-E48E383B0239)
+2026-12-28 23:23:28.518 Df SameDish[44448:208a7] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x60000290ce00>; with scene: <UIWindowScene: 0x103a0bee0>
+2026-12-28 23:23:28.519 Df SameDish[44448:208a7] [com.apple.BacklightServices:scenes] 0x600000c1c6f0 setDelegate:<0x600000c1c780 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:io.github.jaybaner.samedish-default
+2026-12-28 23:23:28.520 Df SameDish[44448:208a7] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a0bee0> (0109867A-6229-4EEB-9084-E48E383B0239)
+2026-12-28 23:23:28.521 Df SameDish[44448:208a7] [com.apple.UIKit:EventDeferring] [0x60000290cd20] Initialized with scene: <UIWindowScene: 0x103a0bee0>; behavior: <_UIEventDeferringBehavior_iOS: 0x600000224a20>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
+2026-12-28 23:23:28.524 Df SameDish[44448:208a7] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x600002608d80; process scope; status: target> was:none
+2026-12-28 23:23:28.524 Df SameDish[44448:208a7] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
+2026-12-28 23:23:28.524 Df SameDish[44448:208a7] [com.apple.UIKit:KeyWindow] Scene target of keyboard event deferring environment did change: 1; scene: UIWindowScene: 0x103a0bee0; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default
+2026-12-28 23:23:28.524 Df SameDish[44448:208a7] [com.apple.UIKit:EventDeferring] [0x60000290cd20] Scene target of event deferring environments did update: scene: 0x103a0bee0; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-28 23:23:28.524 Df SameDish[44448:208a7] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x103a0bee0; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default
+2026-12-28 23:23:28.525 Df SameDish[44448:208a7] [com.apple.UIKit:KeyWindow] Stack[KeyWindow] 0x600000c0eeb0: Taking no further action for migration from LastOneWins -> SystemShellManaged as there are no scenes
+2026-12-28 23:23:28.525 Df SameDish[44448:208a7] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to SystemShellManaged
+2026-12-28 23:23:28.525 Df SameDish[44448:208cf] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
+2026-12-28 23:23:28.525 Df SameDish[44448:208a7] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x103a0bee0; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: UIWindowScene: 0x103a0bee0: Window scene became target of keyboard environment
+2026-12-28 23:23:28.526 Df SameDish[44448:208a7] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a0bee0> (0109867A-6229-4EEB-9084-E48E383B0239)
+2026-12-28 23:23:28.526 Df SameDish[44448:208a7] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a0bee0> (0109867A-6229-4EEB-9084-E48E383B0239)
+2026-12-28 23:23:28.527 Df SameDish[44448:208a7] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a0bee0> (0109867A-6229-4EEB-9084-E48E383B0239)
+2026-12-28 23:23:28.542 Df SameDish[44448:208a7] [com.apple.network:] networkd_settings_read_from_file initialized networkd settings by reading plist directly
+2026-12-28 23:23:28.542 Df SameDish[44448:208a7] [com.apple.network:] networkd_settings_read_from_file initialized networkd settings by reading plist directly
+2026-12-28 23:23:28.697 Df SameDish[44448:208a7] [com.apple.UIKit:Orientation] <UIWindowScene: 0x103a0bee0> (0109867A-6229-4EEB-9084-E48E383B0239) Scene updated orientation preferences: none -> ( Pu )
+2026-12-28 23:23:28.699 Df SameDish[44448:208a7] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+2026-12-28 23:23:28.700 Df SameDish[44448:208a7] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x103a0bee0: Window became key in scene: UIWindow: 0x10380d680; contextId: 0x31D89BB8: reason: UIWindowScene: 0x103a0bee0: Window requested to become key in scene: 0x10380d680
+2026-12-28 23:23:28.700 Df SameDish[44448:208a7] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x103a0bee0; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x10380d680; reason: UIWindowScene: 0x103a0bee0: Window requested to become key in scene: 0x10380d680
+2026-12-28 23:23:28.700 Df SameDish[44448:208a7] [com.apple.UIKit:KeyWindow] Window did become application key: UIWindow: 0x10380d680; contextId: 0x31D89BB8; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default
+2026-12-28 23:23:28.700 Df SameDish[44448:208a7] [com.apple.UIKit:EventDeferring] [0x60000290cd20] Begin local event deferring requested for token: 0x6000026034e0; environments: 1; reason: UIWindowScene: 0x103a0bee0: Begin event deferring in keyboardFocus for window: 0x10380d680
+2026-12-28 23:23:28.703 Df SameDish[44448:208a7] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a0bee0> (0109867A-6229-4EEB-9084-E48E383B0239)
+2026-12-28 23:23:28.705 Df SameDish[44448:208a7] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:io.github.jaybaner.samedish-default  persistentID: 0109867A-6229-4EEB-9084-E48E383B0239
+2026-12-28 23:23:28.706 Df SameDish[44448:208a7] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 5; deactivation reasons: 2080
+2026-12-28 23:23:28.708 Df SameDish[44448:208a7] [com.apple.UIKit:Application] Deactivation reason added: 12; deactivation reasons: 2080 -> 6176; animating application lifecycle event: 1
+2026-12-28 23:23:28.714 Df SameDish[44448:208a7] [com.apple.UIKit:Application] Deactivation reason removed: 11; deactivation reasons: 6176 -> 4128; animating application lifecycle event: 1
+2026-12-28 23:23:28.715 Df SameDish[44448:208a7] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneIntelligenceSupportSettings> on FBSSceneSettings
+2026-12-28 23:23:28.724 Df SameDish[44448:208a7] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a0bee0> (0109867A-6229-4EEB-9084-E48E383B0239)
+2026-12-28 23:23:28.731 Df SameDish[44448:208a7] [com.apple.xpc:connection] [0x103a10ea0] activating connection: mach=true listener=false peer=false name=com.apple.IOSurface.Remote
+2026-12-28 23:23:28.744 Df SameDish[44448:208a7] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [3BDCE463-0F7B-4EBD-9A7A-CA47EBAE5CA4] (reporting strategy default)>
+2026-12-28 23:23:28.744 Df SameDish[44448:208a7] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [32A086B5-D820-492C-A626-2FEE57DC4201] (reporting strategy default)>
+2026-12-28 23:23:28.744 Df SameDish[44448:208a7] [com.apple.network:activity] Set activity <nw_activity 50:1 [3BDCE463-0F7B-4EBD-9A7A-CA47EBAE5CA4] (reporting strategy default)> as the global parent
+2026-12-28 23:23:28.744 Df SameDish[44448:208a7] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+2026-12-28 23:23:28.744 Df SameDish[44448:208a7] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x60000170c440>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1657 (elapsed = 0), _expireHandler: (null)
+2026-12-28 23:23:28.745 Df SameDish[44448:208a7] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000210ed50> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x60000170c440>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1657 (elapsed = 0))
+2026-12-28 23:23:28.745 Df SpringBoard[41101:1e268] [com.apple.FrontBoard:ProcessScene] [0x6000037cf240:(FBSceneManager):sceneID:io.github.jaybaner.samedish-default] Scene action [Logical Activate][0x7132] completed with success: 1
+2026-12-28 23:23:28.746 Df SameDish[44448:208a7] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-12-28 23:23:28.747 Df SameDish[44448:208a7] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:io.github.jaybaner.samedish-default  persistentID: 0109867A-6229-4EEB-9084-E48E383B0239
+2026-12-28 23:23:28.748 Df SameDish[44448:208a7] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a0bee0> (0109867A-6229-4EEB-9084-E48E383B0239)
+2026-12-28 23:23:28.749 Df SameDish[44448:208a7] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a0bee0> (0109867A-6229-4EEB-9084-E48E383B0239)
+2026-12-28 23:23:28.750 Df SameDish[44448:208a7] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:io.github.jaybaner.samedish-default  persistentID: 0109867A-6229-4EEB-9084-E48E383B0239
+2026-12-28 23:23:28.750 Df SameDish[44448:208a7] [com.apple.UIKit:Application] Deactivation reason removed: 12; deactivation reasons: 4128 -> 32; animating application lifecycle event: 1
+2026-12-28 23:23:28.751 Df SameDish[44448:208a7] [com.apple.KeyboardArbiter:Client] Send setDeactivating: N (-DeactivationReason:SuspendedEventsOnly)
+2026-12-28 23:23:28.752 Df SameDish[44448:208a7] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 32 -> 0; animating application lifecycle event: 0
+2026-12-28 23:23:28.754 Df SameDish[44448:208a7] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-28 23:23:28.758 Df SameDish[44448:208a7] [com.apple.xpc:connection] [0x103813110] activating connection: mach=true listener=false peer=false name=com.apple.UIKit.KeyboardManagement.hosted
+2026-12-28 23:23:28.762 Df SpringBoard[41101:1e268] [com.apple.KeyboardArbiter:Handle] RX io.github.jaybaner.samedish(44448) startArbitration
+    expectedState:(null)
+    focusContext:<contextID:836279224 sceneID:io.github.jaybaner.samedish-default>
+    hostingPIDs:() usingFence:Y withSuppression:0
+2026-12-28 23:23:28.763 Df SpringBoard[41101:1e268] [com.apple.KeyboardArbiter:Events] set focusRequestedHandle:<io.github.jaybaner.samedish focus:<contextID:836279224 sceneID:io.github.jaybaner.samedish-default> run:Y hosting:() level:0 active:N wantedState:Disabled #suppr:0 iavHeight:0 onScreen:N>
+2026-12-28 23:23:28.763 Df SameDish[44448:208a7] [com.apple.KeyboardArbiter:Client] handleKeyboardChange: set currentKeyboard:N (wasKeyboard:N)
+2026-12-28 23:23:28.766 Df SpringBoard[41101:1e219] [com.apple.FrontBoard:Scene] [(FBSceneManager):sceneID:io.github.jaybaner.samedish-default] scene content state changed: ready
+2026-12-28 23:23:28.768 Df SpringBoard[41101:1e219] [com.apple.FrontBoard:Scene] [(FBSceneManager):sceneID:io.github.jaybaner.samedish-default] Setting parent scene: (FBSceneManager):com.apple.springboard
+2026-12-28 23:23:28.770 Df SpringBoard[41101:1e219] [com.apple.FrontBoard:Scene] [(FBSceneManager):sceneID:io.github.jaybaner.samedish-default] propagating 5 settings from (FBSceneManager):com.apple.springboard
+2026-12-28 23:23:28.773 Df SpringBoard[41101:1e219] [com.apple.FrontBoard:Scene] [(FBSceneManager):sceneID:io.github.jaybaner.samedish-default] Removing parent scene.
+2026-12-28 23:23:28.774 Df SpringBoard[41101:1e219] [com.apple.FrontBoard:Scene] [(FBSceneManager):sceneID:io.github.jaybaner.samedish-default] Setting parent scene: (FBSceneManager):com.apple.springboard
+2026-12-28 23:23:28.775 Df SpringBoard[41101:1e219] [com.apple.FrontBoard:Scene] [(FBSceneManager):sceneID:io.github.jaybaner.samedish-default] propagating 5 settings from (FBSceneManager):com.apple.springboard
+2026-12-28 23:23:28.785 Df SameDish[44448:208a7] [com.apple.UIKit:KeyboardArbiterClientLog] isWritingToolsHandlingKeyboardTracking:Y (WT ready:Y, Arbiter ready:Y)
+2026-12-28 23:23:28.786 Df SameDish[44448:208a7] [com.apple.FrontBoard:SceneExtension] Realizing settings extension SBUISecureRenderingSettingsExtension on FBSSceneSettings
+2026-12-28 23:23:28.799 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:AppSwitcher] [Main (EmbeddedDisplay)] dispatch event:
+<SBSceneReadySwitcherModifierEvent: 0x600000da6dc0; type: SceneReady; appLayout: <SBAppLayout: 0x600002c6a400; primary: io.github.jaybaner.samedish:default; environment: main> {
+    configuration = full;
+    environment = main;
+    centerConfiguration = undefined;
+    preferredDisplayOrdinal = 0;
+    continuousExposeIdentifier = io.github.jaybaner.samedish;
+    layoutItems = {
+        primary = <SBDisplayItem: 0x600001817240; type: App; bundleIdentifier: io.github.jaybaner.samedish; uniqueIdentifier: sceneID:io.github.jaybaner.samedish-default>;
+    }
+}>
+2026-12-28 23:23:28.800 Df SameDish[44448:208a7] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a0bee0> (0109867A-6229-4EEB-9084-E48E383B0239)
+2026-12-28 23:23:28.801 Df SameDish[44448:208a7] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:io.github.jaybaner.samedish-default  persistentID: 0109867A-6229-4EEB-9084-E48E383B0239
+2026-12-28 23:23:28.829 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:Common] Front display did change: <SBApplication: 0x600003d4c870; io.github.jaybaner.samedish>
+2026-12-28 23:23:28.844 Df SameDish[44448:208cf] [com.apple.CoreAnalytics:client] No XPC connection in Simulator
+2026-12-28 23:23:28.844 E  SameDish[44448:208cf] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-28 23:23:28.868 Df SpringBoard[41101:1e268] [com.apple.runningboard:monitor] Received state update for 44448 (app<io.github.jaybaner.samedish((null))>, running-active-Visible
+2026-12-28 23:23:28.868 Df SameDish[44448:208d1] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
+2026-12-28 23:23:28.874 Df SameDish[44448:208a7] [com.apple.network:activity] <nw_activity 50:1 [3BDCE463-0F7B-4EBD-9A7A-CA47EBAE5CA4] (global parent) (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 3942ms
+2026-12-28 23:23:28.874 Df SameDish[44448:208a7] [com.apple.network:activity] <nw_activity 50:2 [32A086B5-D820-492C-A626-2FEE57DC4201] (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 3942ms
+2026-12-28 23:23:28.874 Df SameDish[44448:208a7] [com.apple.network:activity] Unsetting the global parent activity <nw_activity 50:1 [3BDCE463-0F7B-4EBD-9A7A-CA47EBAE5CA4] (global parent) (reporting strategy default) complete (reason success)>
+2026-12-28 23:23:28.874 Df SameDish[44448:208a7] [com.apple.network:activity] Unset the global parent activity
+2026-12-28 23:23:28.877 Df SameDish[44448:208d1] [com.apple.xpc:session] [0x600002117020] Session created.
+2026-12-28 23:23:28.899 Df SameDish[44448:208cd] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x600002608d80; token: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default; status: ancestor> was:target
+2026-12-28 23:23:28.910 Df SameDish[44448:208d1] [com.apple.xpc:session] [0x600002117020] Session created from connection [0x103a17500]
+2026-12-28 23:23:28.910 Df SameDish[44448:208d1] [com.apple.xpc:connection] [0x103a17500] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
+2026-12-28 23:23:28.910 Df SameDish[44448:208a7] [com.apple.UIKit:EventDeferring] [0x60000290cd20] Scene target of event deferring environments did update: scene: 0x103a0bee0; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-28 23:23:28.910 Df SameDish[44448:208a7] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x103a0bee0; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default
+2026-12-28 23:23:28.910 E  SameDish[44448:208cd] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+2026-12-28 23:23:28.914 Df SameDish[44448:208d1] [com.apple.xpc:session] [0x600002117020] Session activated
+2026-12-28 23:23:28.954 A  SameDish[44448:208d1] (RunningBoardServices) didChangeInheritances
+2026-12-28 23:23:28.955 Df SpringBoard[41101:1e358] [com.apple.runningboard:monitor] Received state update for 44448 (app<io.github.jaybaner.samedish((null))>, running-active-Visible
+2026-12-28 23:23:28.959 Df SameDish[44448:208a7] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+2026-12-28 23:23:29.004 Df SameDish[44448:208d6] [com.apple.xpc:connection] [0x103920060] activating connection: mach=true listener=false peer=false name=com.apple.fontservicesd
+2026-12-28 23:23:29.023 Df SameDish[44448:208d1] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-12-28 23:23:29.023 Df SameDish[44448:208d1] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x60000171be00>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 1657 (elapsed = 0), _expireHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-28 23:23:29.023 Df SameDish[44448:208d1] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000210ed50> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x60000171be00>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 1657 (elapsed = 0))
+2026-12-28 23:23:29.023 Df SameDish[44448:208d1] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x60000210ed50> for task identifier: 2
+2026-12-28 23:23:29.218 Df SameDish[44448:208d1] [com.apple.FileURL:default] kExcludedFromBackupXattrName set on path: /Users/runner/Library/Developer/CoreSimulator/Devices/FE35E0E6-E9D0-43D9-B622-8DC82794E7D8/data/Containers/Data/Application/8F04414C-4301-4723-99CC-86202CF059F2/Library/Application Support/io.github.jaybaner.samedish/RCTAsyncLocalStorage_V1
+2026-12-28 23:23:29.219 E  SameDish[44448:208a7] [com.apple.UIKit:UIFocus] RCTScrollViewComponentView implements focusItemsInRect: - caching for linear focus movement is limited as long as this view is on screen.
+2026-12-28 23:23:29.229 E  SameDish[44448:208a7] [com.apple.UIKit:UIFocus] RCTScrollViewComponentView implements focusItemsInRect: - caching for linear focus movement is limited as long as this view is on screen.
+2026-12-28 23:23:29.261 Df SameDish[44448:208a7] [com.apple.runningboard:connection] Creating side-channel connection to com.apple.runningboard
+2026-12-28 23:23:29.261 Df SameDish[44448:208a7] [com.apple.xpc:connection] [0x103892590] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-28 23:23:29.262 Df SameDish[44448:208a7] [com.apple.runningboard:process] Hit the server for a process handle 1e4d604c0000ada0 that resolved to: [app<io.github.jaybaner.samedish((null))>:44448]
+2026-12-28 23:23:29.318 Df SpringBoard[41101:1e37f] [com.apple.UserNotifications:RemoteNotifications] [io.github.jaybaner.samedish] io.github.jaybaner.samedish application state changed to <RBSProcessState| task:running-active debug:none endowmentNamespace:[
+	com.apple.frontboard.visibility
+	]>
+2026-12-28 23:23:29.397 Df SpringBoard[41101:1e37f] [com.apple.UserNotifications:RemoteNotifications] [io.github.jaybaner.samedish] Ignore becoming foreground for application without push registration
+2026-12-28 23:23:29.441 Df SpringBoard[41101:1e37f] [com.apple.FrontBoard:ProcessWorkspace] [app<io.github.jaybaner.samedish>:44448] Dropping launch assertion.
+2026-12-28 23:23:29.543 A  SameDish[44448:208d6] (RunningBoardServices) didChangeInheritances
+2026-12-28 23:23:29.544 Df SpringBoard[41101:1f15b] [com.apple.runningboard:monitor] Received state update for 44448 (app<io.github.jaybaner.samedish((null))>, running-active-Visible
+2026-12-28 23:23:32.332 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:TraitsArbiter] [SwitcherOrientation] outSwitcherOrientation: portrait (1), outElementsOrientations: {
+    "sceneID:io.github.jaybaner.samedish-default" = 1;
+}
+2026-12-28 23:23:33.259 Df SpringBoard[41101:1f15b] [com.apple.SplashBoard:SnapshotReaper] <XBApplicationSnapshotManifestImpl: 0x600002c54d00> [io.github.jaybaner.samedish] Reaping invalid snapshot <XBApplicationSnapshot: 0x103588300; …258CB236FF3E> [io.github.jaybaner.samedish]
+ invalidReason: expired. expirationDate: 0001-01-01 00:00:00 +0000; how long ago (seconds): 63934269813.258934
+2026-12-28 23:23:33.261 Df SpringBoard[41101:1f15b] [com.apple.SplashBoard:FileManifest] <XBApplicationSnapshotManifestImpl: 0x600002c54d00> [io.github.jaybaner.samedish] Deleting snapshot <XBApplicationSnapshot: 0x103588300; …258CB236FF3E> [io.github.jaybaner.samedish] for reason: _contentType: GeneratedDefault(1)
+2026-12-28 23:23:33.268 Df SpringBoard[41101:1f15b] [com.apple.SplashBoard:FileManifest] <XBApplicationSnapshotManifestImpl: 0x600002c54d00> [io.github.jaybaner.samedish] We don't have any snapshots, so we're clearing our manifest data.
+2026-12-28 23:23:34.394 Df SpringBoard[41101:1e366] [com.apple.SplashBoard:FileManifest] <XBApplicationSnapshotManifestImpl: 0x600002c54d00> [io.github.jaybaner.samedish] We don't have any snapshots, so we're clearing our manifest data.
+2026-12-28 23:23:43.949 Df SameDish[44448:208a7] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:io.github.jaybaner.samedish-default  persistentID: 0109867A-6229-4EEB-9084-E48E383B0239
+2026-12-28 23:23:45.051 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:TraitsArbiter] [SwitcherOrientation] outSwitcherOrientation: portrait (1), outElementsOrientations: {
+    "sceneID:io.github.jaybaner.samedish-default" = 1;
+}
+2026-12-28 23:23:47.175 Df SameDish[44448:208a7] [com.apple.KeyboardArbiter:Client] RX sceneBecameFocused:(null)
+2026-12-28 23:23:47.176 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:KeyboardFocus] [coordinator] using MRU target <com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default pid:44448>
+2026-12-28 23:23:47.176 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:KeyboardFocus] [coordinator] informing scene controller 'com.apple.springboard' of focusTarget: <com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default pid:44448>
+2026-12-28 23:23:47.177 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:KeyboardFocus] [coordinator] keyboard arbiter suggested <nothing> and we replied <com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default pid:44448>
+2026-12-28 23:23:47.178 Df SpringBoard[41101:207d7] [com.apple.KeyboardArbiter:Events] set currentFocus PID:44448 sceneIdentity:io.github.jaybaner.samedish-default
+2026-12-28 23:23:47.180 Df SpringBoard[41101:207d7] [com.apple.runningboard:monitor] Received state update for 44448 (app<io.github.jaybaner.samedish((null))>, running-active-Visible
+2026-12-28 23:23:47.202 Df SpringBoard[41101:1e271] [com.apple.runningboard:monitor] Received state update for 44448 (app<io.github.jaybaner.samedish((null))>, running-active-Visible
+2026-12-28 23:23:47.218 Df SpringBoard[41101:1e271] [com.apple.runningboard:monitor] Received state update for 44448 (app<io.github.jaybaner.samedish((null))>, running-active-Visible
+2026-12-28 23:23:48.571 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:KeyboardFocus] [coordinator] using MRU target <com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default pid:44448>
+2026-12-28 23:23:48.571 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:KeyboardFocus] [coordinator] informing scene controller 'com.apple.springboard' of focusTarget: <com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default pid:44448>
+2026-12-28 23:23:48.572 Df SpringBoard[41101:1e219] [com.apple.SpringBoard:KeyboardFocus] [coordinator] keyboard arbiter suggested <nothing> and we replied <com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default pid:44448>
+2026-12-28 23:23:48.572 Df SpringBoard[41101:20c21] [com.apple.KeyboardArbiter:Events] set currentFocus PID:44448 sceneIdentity:io.github.jaybaner.samedish-default
+2026-12-28 23:23:53.641 E  SpringBoard[41101:1e271] [com.apple.UIKit:KeyboardArbiter] [<_UIKeyboardArbiterClientHandle: 0x600003a012b0; [app<io.github.jaybaner.samedish((null))>:44448] <<UIKBArbiterClientFocusContext: 0x600000367460; contextID = 31d89bb8; sceneIdentity = com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aio.github.jaybaner.samedish-default >>; hosting PIDs {(
+)}; level 0.000000; active NO [wants NO]; suppression 0; iav 0.000000; on screen NO; isAcquiringFocus: YES>] Acquiring focus timer elapsed, clearing acquiring focus state
