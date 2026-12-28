@@ -4,29 +4,67 @@ appId: io.github.jaybaner.samedish
     clearState: true
 - extendedWaitUntil:
     visible: "All"
-    timeout: 60000
+    timeout: 90000
 - takeScreenshot: 1-dishes
 - tapOn: "Chicken shawarma.*"
 - extendedWaitUntil:
-    visible: "Make it my usual"
-    timeout: 15000
+    visible: "Close"
+    timeout: 30000
 - waitForAnimationToEnd
 - takeScreenshot: 2-shawarma
+- scrollUntilVisible:
+    element: "Share it"
+    direction: DOWN
+- waitForAnimationToEnd
+- takeScreenshot: 3-say-this
 - tapOn: "Make it my usual"
-- assertVisible: "Remove usual"
+- extendedWaitUntil:
+    visible: "Remove usual"
+    timeout: 15000
+- scrollUntilVisible:
+    element: "Close"
+    direction: UP
 - tapOn: "Close"
 - waitForAnimationToEnd
 - tapOn: "Butter chicken and naan.*"
+- extendedWaitUntil:
+    visible: "Close"
+    timeout: 30000
 - waitForAnimationToEnd
-- takeScreenshot: 3-butter-chicken
+- takeScreenshot: 4-butter-chicken
+- scrollUntilVisible:
+    element: "Share it"
+    direction: DOWN
 - tapOn: "Make it my usual"
+- scrollUntilVisible:
+    element: "Close"
+    direction: UP
 - tapOn: "Close"
 - waitForAnimationToEnd
 - tapOn: "Usuals.*"
-- assertVisible: "Chicken shawarma.*"
-- takeScreenshot: 4-usuals
+- extendedWaitUntil:
+    visible: "Chicken shawarma.*"
+    timeout: 15000
+- takeScreenshot: 5-usuals
+- tapOn: "About"
+- waitForAnimationToEnd
+- takeScreenshot: 6-about
+- tapOn: "Dishes"
+- tapOn: "What are you having?"
+- inputText: "ramen"
+- waitForAnimationToEnd
+- takeScreenshot: 7-search
+- pressKey: Enter
+- waitForAnimationToEnd
+- tapOn: "Usuals.*"
 - tapOn: "Chicken shawarma.*"
-- waitForAnimationToEnd
+- extendedWaitUntil:
+    visible: "Close"
+    timeout: 30000
+- scrollUntilVisible:
+    element: "Share it"
+    direction: DOWN
 - tapOn: "Share it"
-- waitForAnimationToEnd
+- waitForAnimationToEnd:
+    timeout: 15000
 - takeScreenshot: 9-share-check
