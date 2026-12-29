@@ -70,11 +70,14 @@ jobs:
           shoot medium 'iPhone [0-9]+ Pro \('
           shoot large 'iPhone [0-9]+ Pro Max \('
           cp ~/Library/Logs/DiagnosticReports/SameDish* shots/ 2>/dev/null || true
+          if [ "$FAILED" = 0 ]; then rm -rf shots/*/debug; fi
           exit $FAILED
       - name: Save screenshots and logs to their own branch
         if: always()
         run: |
-          rm -f shots/xcodebuild.log.gz && gzip -f shots/xcodebuild.log
+          gzip -f shots/xcodebuild.log || true
+          # GitHub refuses files over 100 MB, and the test's own logs can be huge.
+          find shots -type f -size +15M -print -delete
           git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan screenshots && git reset -q && git add -f shots && git commit -qm "Screenshots from the iPhone simulator" && git push -f origin screenshots
   # GitHub sometimes has no free Mac and drops the job. Wait a little and try again, up to 8 times.
