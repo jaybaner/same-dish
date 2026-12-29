@@ -65,19 +65,23 @@ jobs:
             xcrun simctl launch "$ID" $APP && sleep 40
             (cd "shots/$1" && maestro --device "$ID" test --debug-output debug ../../e2e/flow.yaml 2>&1 | tee flow.log; exit "${PIPESTATUS[0]}") || FAILED=1
             xcrun simctl io "$ID" screenshot "shots/$1/last-screen.png" || true
+            # Maestro keeps its screenshots among its logs, so copy them out wherever they are.
+            find shots/$1 "$HOME/.maestro" -type f -name '[0-9]-*.png' -exec cp -n {} "shots/$1/" \; 2>/dev/null || true
+            mv "$HOME/.maestro/tests" "$HOME/.maestro/tests-$1" 2>/dev/null || true
+            ls -la "shots/$1"
             xcrun simctl shutdown "$ID"
           }
           shoot medium 'iPhone [0-9]+ Pro \('
           shoot large 'iPhone [0-9]+ Pro Max \('
           cp ~/Library/Logs/DiagnosticReports/SameDish* shots/ 2>/dev/null || true
-          if [ "$FAILED" = 0 ]; then rm -rf shots/*/debug; fi
+          for d in medium large; do [ "$(ls shots/$d/[0-9]-*.png | wc -l)" -ge 8 ] || { echo "Screenshots missing for $d"; find shots -name '*.png'; FAILED=1; }; done
           exit $FAILED
       - name: Save screenshots and logs to their own branch
         if: always()
         run: |
           gzip -f shots/xcodebuild.log || true
           # GitHub refuses files over 100 MB, and the test's own logs can be huge.
-          find shots -type f -size +15M -print -delete
+          find shots -type f -size +15M ! -name '*.png' -print -delete
           git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan screenshots && git reset -q && git add -f shots && git commit -qm "Screenshots from the iPhone simulator" && git push -f origin screenshots
   # GitHub sometimes has no free Mac and drops the job. Wait a little and try again, up to 8 times.
