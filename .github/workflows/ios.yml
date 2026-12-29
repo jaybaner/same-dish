@@ -4,8 +4,13 @@ on:
     branches: [main]
     paths: ['App.tsx', 'src/**', 'app.json', 'package.json', 'e2e/**', '.github/workflows/ios.yml']
   workflow_dispatch:
+    inputs:
+      attempt:
+        description: How many times this has been tried
+        default: '1'
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: iphone-app
   cancel-in-progress: true
@@ -13,7 +18,11 @@ jobs:
   build:
     runs-on: macos-26
     timeout-minutes: 100
+    outputs:
+      started: ${{ steps.started.outputs.started }}
     steps:
+      - id: started
+        run: echo "started=yes" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
@@ -68,3 +77,16 @@ jobs:
           rm -f shots/xcodebuild.log.gz && gzip -f shots/xcodebuild.log
           git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan screenshots && git reset -q && git add -f shots && git commit -qm "Screenshots from the iPhone simulator" && git push -f origin screenshots
+  # GitHub sometimes has no free Mac and drops the job. Wait a little and try again, up to 8 times.
+  retry:
+    needs: build
+    if: ${{ !cancelled() && needs.build.result != 'success' && needs.build.outputs.started != 'yes' }}
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      N: ${{ inputs.attempt || '1' }}
+    steps:
+      - run: |
+          if [ "$N" -ge 8 ]; then echo "No Mac after $N tries"; exit 1; fi
+          sleep 300
+          gh workflow run ios.yml --repo "$GITHUB_REPOSITORY" --ref main -f attempt=$((N + 1))
